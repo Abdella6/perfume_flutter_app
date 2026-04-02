@@ -1,0 +1,5 @@
+# Add these keys to ios/Runner/Info.plist:
+<key>NSPhotoLibraryUsageDescription</key>
+<string>This app needs access to your photo library to add perfume and brand images.</string>
+<key>NSCameraUsageDescription</key>
+<string>This app needs camera access to take perfume photos.</string>
